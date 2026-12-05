@@ -1,0 +1,18 @@
+# Compiled binaries
+/dns_server
+/dns_client
+/client/client
+/server/server
+/dns/dns_server
+*.exe
+
+# Test and coverage output
+*.out
+*.test
+coverage.out
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
